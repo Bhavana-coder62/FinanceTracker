@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>FinanceTracker</h2>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Expenses</li>
+            <li>Budgets</li>
+            <li>Reports</li>
+            <li>Settings</li>
+           
+
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Dashboard Overview</h1>
+            <button class="add-btn">+ Add Expense</button>
+        </div>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card card1">
+                <h3>Total Balance</h3>
+                <p>₹ 52,300</p>
+            </div>
+
+            <div class="card card2">
+                <h3>Total Income</h3>
+                <p>₹ 80,000</p>
+            </div>
+
+            <div class="card card3">
+                <h3>Total Expenses</h3>
+                <p>₹ 27,700</p>
+            </div>
+        </div>
+
+        <!-- Transactions -->
+        <section class="transactions">
+            <h2>Recent Transactions</h2>
+
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                </tr>
+
+                <tr>
+                    <td>02 Dec 2025</td>
+                    <td>Grocery Shopping</td>
+                    <td>Food</td>
+                    <td class="red">- ₹ 1,250</td>
+                </tr>
+
+                <tr>
+                    <td>01 Dec 2025</td>
+                    <td>Salary</td>
+                    <td>Income</td>
+                    <td class="green">+ ₹ 30,000</td>
+                </tr>
+
+                <tr>
+                    <td>30 Nov 2025</td>
+                    <td>Internet Bill</td>
+                    <td>Bills</td>
+                    <td class="red">- ₹ 799</td>
+                </tr>
+
+                <tr>
+                    <td>29 Nov 2025</td>
+                    <td>Cafe</td>
+                    <td>Food</td>
+                    <td class="red">- ₹ 250</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<div class="header">
+    <button onclick="history.back()" class="back-btn">← Back</button>
+    <h1>Dashboard Overview</h1>
+    <button class="add-btn">+ Add Expense</button>
+</div>
+
+
+</body>
+</html>
